@@ -7,7 +7,7 @@ QuickServe/
 │   ├── src/main/java/.../
 │   │   ├── Config/              # OpenAPI, WebSocket/STOMP, WebMvc, DataInitializer
 │   │   ├── Common/              # ApiResponse, PagedResponse
-│   │   ├── Controller/          # REST Controllers (Auth, Public QR, Admin, Staff, etc.)
+│   │   ├── Controller/          # REST Controllers (Auth, Public QR, Admin, Staff, etc)
 │   │   ├── Dto/                 # Request & Response DTOs with Bean Validation
 │   │   ├── Entity/              # JPA Entities & Enums
 │   │   ├── Exception/           # GlobalExceptionHandler & custom exceptions
